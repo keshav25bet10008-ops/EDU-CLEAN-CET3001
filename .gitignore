@@ -1,0 +1,24 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Extracted OULAD CSVs are local-only. The compressed archive data/oulad.zip is included.
+data/raw/*
+!data/raw/README.md
+!data/raw/.gitkeep
+
+# Keep reviewed aggregate results; withhold row-level derived student outputs.
+outputs/real_oulad/**/processed/
+outputs/real_oulad/**/tables/outlier_detection_results.csv
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

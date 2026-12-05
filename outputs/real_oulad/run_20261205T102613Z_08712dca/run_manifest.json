@@ -1,0 +1,119 @@
+{
+  "manifest_type": "public_release_manifest",
+  "run_id": "20261205T102613Z_08712dca",
+  "status": "COMPLETED",
+  "started_utc": "2026-12-05 10:26:13",
+  "finished_utc": "2026-12-05 10:28:13",
+  "elapsed_seconds": 120.3,
+  "command": "python -m educlean.run_milestone2 --raw-dir data/raw --out-dir outputs/real_oulad --fresh-run",
+  "raw_data_location": "data/raw/ (extracted locally from data/oulad.zip)",
+  "input_sha256_before": {
+    "courses.csv": "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75",
+    "assessments.csv": "9ce92381e4a0ac457f8e251b2eb2c179ed51e023ab30d1d671a0268bd62316ba",
+    "vle.csv": "d7a146497edd0e47ef536144b58796c07b554002d3753e848b8e4cd8a56f4c38",
+    "studentInfo.csv": "815fbc3e2de29f79900bc63f0345a35db62c9146afaa1d86e7107b8b3beffc60",
+    "studentRegistration.csv": "bbc87a0de1fe2a9ec6decce1ca6c1a02cf17b54ad3bdcc673fc6413b41c61d47",
+    "studentAssessment.csv": "b1839e17618a5de36b6d189a242d3123f7939a56c8c9ccef0c17b9199c614a6b",
+    "studentVle.csv": "52668253d876c5becbcb72185977152700cecab2942aca807fecc3dd54b937f0"
+  },
+  "input_sha256_after": {
+    "courses.csv": "4f16eee7454b15e109b0a21a0e43be820e6846ed6f9301bb7feb5ab5ad737a75",
+    "assessments.csv": "9ce92381e4a0ac457f8e251b2eb2c179ed51e023ab30d1d671a0268bd62316ba",
+    "vle.csv": "d7a146497edd0e47ef536144b58796c07b554002d3753e848b8e4cd8a56f4c38",
+    "studentInfo.csv": "815fbc3e2de29f79900bc63f0345a35db62c9146afaa1d86e7107b8b3beffc60",
+    "studentRegistration.csv": "bbc87a0de1fe2a9ec6decce1ca6c1a02cf17b54ad3bdcc673fc6413b41c61d47",
+    "studentAssessment.csv": "b1839e17618a5de36b6d189a242d3123f7939a56c8c9ccef0c17b9199c614a6b",
+    "studentVle.csv": "52668253d876c5becbcb72185977152700cecab2942aca807fecc3dd54b937f0"
+  },
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "mask_rates_pct": [
+      5,
+      10,
+      20
+    ],
+    "mechanisms": [
+      "MCAR",
+      "MAR"
+    ],
+    "benchmarks": [
+      [
+        "TMA_CMA",
+        [
+          "TMA",
+          "CMA"
+        ]
+      ],
+      [
+        "Exam",
+        [
+          "Exam"
+        ]
+      ]
+    ],
+    "score_min": 0.0,
+    "score_max": 100.0,
+    "min_group_size": 5,
+    "knn_k": 5,
+    "mar_gamma": 2.0,
+    "min_eligible": 50,
+    "z_threshold": 3.0,
+    "mz_threshold": 3.5,
+    "iqr_k": 1.5,
+    "include_iqr": true,
+    "min_outlier_group_size": 10,
+    "injection_rates_pct": [
+      1,
+      2,
+      5
+    ],
+    "injection_high_range": [
+      5.0,
+      20.0
+    ],
+    "injection_low_range": [
+      0.05,
+      0.2
+    ],
+    "sensitivity": true,
+    "chunk_size": 500000,
+    "exemplar": [
+      "TMA_CMA",
+      "MCAR",
+      20,
+      42
+    ]
+  },
+  "config_sha256": "08712dca2707409b756e82eaba4ea0ad78173aa129adf7321a721ef2ce36d55a",
+  "raw_files_unchanged": true,
+  "skipped_or_failed": 0,
+  "source_run_manifest_sha256": "d8cfa33de6fdae14cc04387a1953a0c46e004c51c066d832049041b3cbbfc3cb",
+  "published_artifacts_sha256": {
+    "figures/before_after_distributions.png": "0c311c9920e97a34b4605d98aef8038fa1fa63e29620a82e33a58300c22491a3",
+    "figures/missingness_heatmap.png": "cff0342a3b82d182fa079af116724de209f1cddb5bba91a36c3e87e924a2d285",
+    "milestone2_experiment_log.md": "c22ff9af1f7f45cabed00e27bb3bdbf46131cb633f82e675c1599721b7455deb",
+    "tables/imputation_comparison.csv": "463f1f5ea1e5d629e114634de4368ab1a40b00f99bb58ab243625dff71aceaaa",
+    "tables/imputation_fallback_counts.csv": "0b76b5d425de5b34b41eecfad4779db962151079aaae4177c341d805d8707a0c",
+    "tables/imputation_recovery_metrics.csv": "8b1770106bf52c8ebb50012882341acb0bf5d4d7edffde81f45564663ae62e55",
+    "tables/missingness_patterns.csv": "b8811cd64a4f93bdb7efc7415fd3b12c72013faa8411202b7c53f6598b9a85c1",
+    "tables/outlier_detection_summary.csv": "1240f767616aee6d6292f8e72f302326184c1c13aa220b3b2f37b6115b0e06f4",
+    "tables/outlier_handling_comparison.csv": "0192353b72839676b4da25cf9bc9b3ef737cbba158dc8b1ceaae8fbe9b20d76b",
+    "tables/outlier_injection_runs.csv": "0f47cfe01a6c093c52f306a1ccd21eecd0081d4c72b0c5563460120d302bf0d4",
+    "tables/outlier_method_comparison.csv": "01f753037de85483637bb5e362aec36a8e537b05f015576a7a7b52cb5e05c6d1"
+  },
+  "publication_scope": {
+    "note": "This public manifest hashes only the artifacts included in this repository release.",
+    "withheld_row_level_artifacts": [
+      "tables/outlier_detection_results.csv (contains student-level identifiers and records)",
+      "processed/studentAssessment_with_indicators.csv.gz (student-level derived records)",
+      "processed/exemplar_imputation.csv.gz (student-level example records)"
+    ],
+    "replacement": "tables/outlier_detection_summary.csv contains aggregated counts without student identifiers."
+  }
+}

@@ -1,0 +1,321 @@
+run_id,table,column,dimension,group,n_rows,n_missing,pct_missing,note
+20261205T102613Z_08712dca,courses.csv,code_module,column_overall,all,22,0,0.0,
+20261205T102613Z_08712dca,courses.csv,code_presentation,column_overall,all,22,0,0.0,
+20261205T102613Z_08712dca,courses.csv,module_presentation_length,column_overall,all,22,0,0.0,
+20261205T102613Z_08712dca,assessments.csv,code_module,column_overall,all,206,0,0.0,
+20261205T102613Z_08712dca,assessments.csv,code_presentation,column_overall,all,206,0,0.0,
+20261205T102613Z_08712dca,assessments.csv,id_assessment,column_overall,all,206,0,0.0,
+20261205T102613Z_08712dca,assessments.csv,assessment_type,column_overall,all,206,0,0.0,
+20261205T102613Z_08712dca,assessments.csv,date,column_overall,all,206,11,5.3398,HYPOTHESIS (unverified): structural/context (assessment without a stored cut-off date)
+20261205T102613Z_08712dca,assessments.csv,weight,column_overall,all,206,0,0.0,
+20261205T102613Z_08712dca,vle.csv,id_site,column_overall,all,6364,0,0.0,
+20261205T102613Z_08712dca,vle.csv,code_module,column_overall,all,6364,0,0.0,
+20261205T102613Z_08712dca,vle.csv,code_presentation,column_overall,all,6364,0,0.0,
+20261205T102613Z_08712dca,vle.csv,activity_type,column_overall,all,6364,0,0.0,
+20261205T102613Z_08712dca,vle.csv,week_from,column_overall,all,6364,5243,82.3853,
+20261205T102613Z_08712dca,vle.csv,week_to,column_overall,all,6364,5243,82.3853,
+20261205T102613Z_08712dca,studentInfo.csv,code_module,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,code_presentation,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,id_student,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,gender,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,region,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,highest_education,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,imd_band,column_overall,all,32593,1111,3.4087,HYPOTHESIS (unverified): unrecorded categorical (deprivation band)
+20261205T102613Z_08712dca,studentInfo.csv,age_band,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,num_of_prev_attempts,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,studied_credits,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,disability,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentInfo.csv,final_result,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentRegistration.csv,code_module,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentRegistration.csv,code_presentation,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentRegistration.csv,id_student,column_overall,all,32593,0,0.0,
+20261205T102613Z_08712dca,studentRegistration.csv,date_registration,column_overall,all,32593,45,0.1381,HYPOTHESIS (unverified): unrecorded registration date
+20261205T102613Z_08712dca,studentRegistration.csv,date_unregistration,column_overall,all,32593,22521,69.0977,HYPOTHESIS (unverified): structural (expected missing if the student never withdrew)
+20261205T102613Z_08712dca,studentAssessment.csv,id_assessment,column_overall,all,173912,0,0.0,
+20261205T102613Z_08712dca,studentAssessment.csv,id_student,column_overall,all,173912,0,0.0,
+20261205T102613Z_08712dca,studentAssessment.csv,date_submitted,column_overall,all,173912,0,0.0,
+20261205T102613Z_08712dca,studentAssessment.csv,is_banked,column_overall,all,173912,0,0.0,
+20261205T102613Z_08712dca,studentAssessment.csv,score,column_overall,all,173912,173,0.0995,HYPOTHESIS (unverified): score absent on an existing submission record
+20261205T102613Z_08712dca,studentVle.csv,code_module,column_overall,all,10655280,0,0.0,
+20261205T102613Z_08712dca,studentVle.csv,code_presentation,column_overall,all,10655280,0,0.0,
+20261205T102613Z_08712dca,studentVle.csv,id_student,column_overall,all,10655280,0,0.0,
+20261205T102613Z_08712dca,studentVle.csv,id_site,column_overall,all,10655280,0,0.0,
+20261205T102613Z_08712dca,studentVle.csv,date,column_overall,all,10655280,0,0.0,
+20261205T102613Z_08712dca,studentVle.csv,sum_click,column_overall,all,10655280,0,0.0,
+20261205T102613Z_08712dca,studentAssessment.csv,score,overall,all,173912,173,0.09947559685358112,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,assessment_type,CMA,70527,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,assessment_type,Exam,4959,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,assessment_type,TMA,98426,173,0.17576656574482352,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,is_banked,0,172003,172,0.09999825584437481,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,is_banked,1,1909,1,0.05238344683080147,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_module,AAA,3149,3,0.09526833915528739,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_module,BBB,43032,53,0.1231641569064882,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_module,CCC,18940,11,0.05807814149947202,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_module,DDD,30864,49,0.15876101607050286,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_module,EEE,7893,7,0.08868617762574434,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_module,FFF,54815,46,0.08391863541001551,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_module,GGG,15219,4,0.0262829358039293,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_presentation,2013B,33824,48,0.14191106906338694,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_presentation,2013J,49018,36,0.07344240891101228,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_presentation,2014B,38896,47,0.12083504730563555,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_presentation,2014J,52174,42,0.08049986583355695,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1752,359,1,0.2785515320334262,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1753,342,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1754,331,1,0.3021148036253776,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1755,303,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1756,298,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1758,337,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1759,317,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1760,304,1,0.32894736842105265,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1761,280,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,1762,278,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14984,1352,5,0.3698224852071006,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14985,1217,1,0.08216926869350863,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14986,1065,3,0.28169014084507044,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14987,931,2,0.21482277121374865,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14988,876,2,0.228310502283105,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14989,766,3,0.391644908616188,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14991,1189,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14992,1070,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14993,985,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14994,935,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14995,870,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14996,1695,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14997,1524,1,0.06561679790026247,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14998,1316,5,0.3799392097264438,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,14999,1227,2,0.16299918500407498,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15000,1163,1,0.08598452278589853,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15001,1034,1,0.09671179883945841,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15003,1490,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15004,1350,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15005,1257,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15006,1183,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15007,1136,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15008,1189,1,0.08410428931875526,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15009,1086,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15010,928,3,0.3232758620689655,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15011,822,2,0.24330900243309003,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15012,791,4,0.5056890012642224,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15013,684,7,1.023391812865497,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15015,1054,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15016,973,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15017,878,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15018,819,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15019,769,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15020,1776,4,0.22522522522522523,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15021,1586,1,0.06305170239596469,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15022,1465,3,0.20477815699658702,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15023,1328,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,15024,1253,2,0.1596169193934557,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24282,937,2,0.21344717182497333,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24283,689,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24284,613,1,0.1631321370309951,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24285,583,2,0.34305317324185247,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24286,1346,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24287,1029,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24288,839,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24289,706,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24290,747,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24291,1428,3,0.21008403361344538,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24292,1128,2,0.1773049645390071,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24293,965,1,0.10362694300518134,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24294,916,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24295,1917,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24296,1534,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24297,1301,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24298,1094,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,24299,1168,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25334,988,3,0.30364372469635625,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25335,883,2,0.22650056625141562,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25336,802,3,0.3740648379052369,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25337,725,1,0.13793103448275862,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25338,618,2,0.32362459546925565,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25339,503,7,1.3916500994035785,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25340,602,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25341,1010,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25342,906,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25343,831,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25344,753,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25345,653,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25346,581,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25347,518,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25348,1491,2,0.1341381623071764,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25349,1314,2,0.15220700152207,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25350,1231,2,0.16246953696181965,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25351,1116,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25352,971,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25353,845,2,0.23668639053254437,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25354,968,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25355,930,1,0.10752688172043011,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25356,782,3,0.3836317135549872,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25357,713,2,0.2805049088359046,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25358,617,1,0.1620745542949757,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25359,526,2,0.38022813688212925,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25360,450,2,0.4444444444444444,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25361,524,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25362,1415,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25363,1325,5,0.37735849056603776,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25364,1231,2,0.16246953696181965,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25365,1134,1,0.08818342151675485,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25366,1043,2,0.19175455417066156,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25367,915,2,0.2185792349726776,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,25368,950,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30709,825,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30710,748,1,0.13368983957219252,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30711,682,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30712,629,2,0.3179650238473768,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30714,533,1,0.18761726078799248,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30715,462,1,0.21645021645021645,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30716,413,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30717,372,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30719,930,1,0.10752688172043011,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30720,826,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30721,770,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,30722,703,1,0.1422475106685633,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34860,1361,6,0.440852314474651,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34861,1231,1,0.08123476848090982,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34862,1076,1,0.09293680297397769,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34863,975,3,0.3076923076923077,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34864,871,3,0.34443168771526983,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34865,1091,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34866,1016,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34867,952,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34868,922,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34869,899,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34870,912,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34871,889,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34873,1859,3,0.16137708445400753,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34874,1661,3,0.1806140878988561,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34875,1402,1,0.07132667617689016,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34876,1313,2,0.15232292460015232,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34877,1158,3,0.25906735751295334,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34878,1470,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34879,1352,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34880,1252,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34881,1224,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34882,1193,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34883,1196,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34884,1160,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34886,1192,1,0.08389261744966443,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34887,1055,1,0.0947867298578199,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34888,881,4,0.4540295119182747,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34889,804,2,0.24875621890547264,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34890,715,3,0.4195804195804196,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34891,935,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34892,857,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34893,785,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34894,755,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34895,743,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34896,747,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34897,727,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34899,1826,2,0.10952902519167579,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34900,1601,3,0.18738288569643974,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34901,1398,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34902,1307,3,0.22953328232593725,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34903,1137,1,0.08795074758135445,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34904,1454,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34905,1363,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34906,1254,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34907,1234,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34908,1213,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34909,1213,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,34910,1184,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37415,784,1,0.12755102040816327,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37416,741,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37417,676,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37418,724,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37419,685,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37420,652,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37421,641,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37422,576,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37423,471,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37425,672,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37426,612,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37427,549,1,0.18214936247723132,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37428,592,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37429,559,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37430,532,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37431,519,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37432,467,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37433,394,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37435,586,2,0.3412969283276451,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37436,540,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37437,500,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37438,531,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37439,504,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37440,479,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37441,473,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37442,416,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,id_assessment,37443,344,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,final_result,Distinction,26330,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,final_result,Fail,28466,67,0.2353685098011663,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,final_result,Pass,106021,34,0.0320691183822073,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,final_result,Withdrawn,13095,72,0.5498281786941581,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,assessment_typexis_banked,CMA|0,69956,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,assessment_typexis_banked,CMA|1,571,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,assessment_typexis_banked,Exam|0,4959,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,assessment_typexis_banked,TMA|0,97088,172,0.17715886618325644,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,assessment_typexis_banked,TMA|1,1338,1,0.07473841554559044,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,AAA|2013J,1633,2,0.1224739742804654,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,AAA|2014J,1516,1,0.06596306068601583,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,BBB|2013B,11256,16,0.14214641080312723,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,BBB|2013J,14375,10,0.06956521739130435,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,BBB|2014B,9993,17,0.17011908335835085,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,BBB|2014J,7408,10,0.13498920086393087,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,CCC|2014B,7489,5,0.06676458806249165,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,CCC|2014J,11451,6,0.05239717055279015,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,DDD|2013B,10373,18,0.1735274269738745,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,DDD|2013J,7936,8,0.10080645161290322,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,DDD|2014B,4542,11,0.242184059885513,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,DDD|2014J,8013,12,0.1497566454511419,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,EEE|2013J,2884,3,0.10402219140083217,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,EEE|2014B,1780,2,0.11235955056179775,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,EEE|2014J,3229,2,0.06193868070610096,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,FFF|2013B,12195,14,0.11480114801148011,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,FFF|2013J,16240,12,0.07389162561576355,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,FFF|2014B,10196,11,0.10788544527265595,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,FFF|2014J,16184,9,0.05561047948591201,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,GGG|2013J,5950,1,0.01680672268907563,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,GGG|2014B,4896,1,0.02042483660130719,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentation,GGG|2014J,4373,2,0.0457351932311914,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,AAA|2013J|TMA,1633,2,0.1224739742804654,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,AAA|2014J|TMA,1516,1,0.06596306068601583,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,BBB|2013B|CMA,5049,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,BBB|2013B|TMA,6207,16,0.2577734815530852,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,BBB|2013J|CMA,6416,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,BBB|2013J|TMA,7959,10,0.12564392511622063,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,BBB|2014B|CMA,4493,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,BBB|2014B|TMA,5500,17,0.3090909090909091,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,BBB|2014J|TMA,7408,10,0.13498920086393087,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,CCC|2014B|CMA,3920,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,CCC|2014B|Exam,747,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,CCC|2014B|TMA,2822,5,0.1771793054571226,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,CCC|2014J|CMA,5846,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,CCC|2014J|Exam,1168,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,CCC|2014J|TMA,4437,6,0.1352265043948614,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2013B|CMA,5252,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2013B|Exam,602,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2013B|TMA,4519,18,0.39831821199380396,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2013J|Exam,968,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2013J|TMA,6968,8,0.1148105625717566,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2014B|Exam,524,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2014B|TMA,4018,11,0.273768043802887,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2014J|Exam,950,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,DDD|2014J|TMA,7063,12,0.16989947614328188,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,EEE|2013J|TMA,2884,3,0.10402219140083217,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,EEE|2014B|TMA,1780,2,0.11235955056179775,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,EEE|2014J|TMA,3229,2,0.06193868070610096,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,FFF|2013B|CMA,6681,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,FFF|2013B|TMA,5514,14,0.2538991657598839,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,FFF|2013J|CMA,8847,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,FFF|2013J|TMA,7393,12,0.1623157040443663,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,FFF|2014B|CMA,5549,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,FFF|2014B|TMA,4647,11,0.23671185711211534,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,FFF|2014J|CMA,8915,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,FFF|2014J|TMA,7269,9,0.12381345439537764,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,GGG|2013J|CMA,3749,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,GGG|2013J|TMA,2201,1,0.04543389368468878,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,GGG|2014B|CMA,3063,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,GGG|2014B|TMA,1833,1,0.05455537370430987,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,GGG|2014J|CMA,2747,0,0.0,natural missingness
+20261205T102613Z_08712dca,studentAssessment.csv,score,code_modulexcode_presentationxassessment_type,GGG|2014J|TMA,1626,2,0.12300123001230012,natural missingness

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use the EDU-CLEAN code or results, please cite this project and the original OULAD dataset."
+title: "EDU-CLEAN: Student Data Preprocessing and Quality Analysis System"
+authors:
+  - family-names: Hardainiya
+    given-names: Keshav
+version: "1.0.0"
+date-released: "2026-12-05"
+abstract: >-
+  An educational data preprocessing project that profiles missingness,
+  compares controlled imputation methods, detects outliers in VLE activity,
+  and evaluates injected anomalies using the Open University Learning
+  Analytics Dataset.
